@@ -17,7 +17,7 @@
 |url|string|是|需要代理的目标接口|
 |callback|string|否|需要用到`jsonp`时加此参数(**`POST`方式请求时`jsonp`无效**)|
 
-## `ip`接口
+## `ip`地址查询接口
 - 请求方式：`GET/POST`
 - 请求地址：https://bird.ioliu.cn/ip
 - 返回值类型：`json/jsonp/xml`
@@ -28,7 +28,7 @@
 |type|string|否|返回数据的格式,`xml`或`json`，默认`json`|
 |callback|string|否|需要用到`jsonp`时加此参数(**`POST`方式请求时`jsonp`无效**)|
 
-## `joke`接口
+## `joke`笑话接口
 - 请求方式：`GET/POST`
 - 趣图地址: https://bird.ioliu.cn/joke/
 - 笑话地址: https://bird.ioliu.cn/joke/?type=text
@@ -47,7 +47,7 @@
 > ⚠️若sort存在，则time必须同时存在  
 ⚠️ 随机获取链接不需要参数page、pagesize、sort、time
 
-## `mobile`接口
+## `mobile`手机号码接口
 - 请求方式：`GET/POST`
 - 请求地址：https://bird.ioliu.cn/mobile
 - 返回值类型：`json/jsonp/xml`
@@ -58,7 +58,7 @@
 |type|string|否|返回数据的格式,`xml`或`json`，默认`json`|
 |callback|string|否|需要用到`jsonp`时加此参数(**`POST`方式请求时`jsonp`无效**)|
 
-## `netease`接口
+## `netease`网易云音乐接口
 - 请求方式：`GET`
 - 歌曲接口：https://bird.ioliu.cn/netease?id=222222
 - 歌单接口：https://bird.ioliu.cn/netease?playlist_id=222222
@@ -69,7 +69,7 @@
 |id/playlist_id|string|是|`id/playlist_id`:需要查询的歌曲或者歌单`id`|
 |callback|string|否|需要用到`jsonp`时加此参数|
 
-## `weather`接口
+## `weather`天气查询接口
 - 请求方式：`GET/POST`
 - 请求地址：https://bird.ioliu.cn/weather
 - 返回值类型：`json/jsonp/xml`
