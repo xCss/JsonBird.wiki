@@ -1,0 +1,52 @@
+## `v1`代理接口：
+- 请求方式：`GET/POST`
+- 请求地址：https://bird.ioliu.cn/v1
+- 返回值类型：`json/jsonp`  
+
+|名称|类型|必须|说明|  
+|----|----|----|----|
+|url|string|是|需要代理的目标接口|
+|callback|string|否|需要用到`jsonp`时加此参数(**`POST`方式请求时`jsonp`无效**)|
+
+## `ip`接口
+- 请求方式：`GET/POST`
+- 请求地址：https://bird.ioliu.cn/ip
+- 返回值类型：`json/jsonp/xml`
+
+|名称|类型|必须|说明|  
+|----|----|----|----|
+|ip|string|否|要查询的ip，(不带ip参数则查询当前浏览者ip)|
+|type|string|否|返回数据的格式,`xml`或`json`，默认`json`|
+|callback|string|否|需要用到`jsonp`时加此参数(**`POST`方式请求时`jsonp`无效**)|
+
+## `weather`接口
+- 请求方式：`GET/POST`
+- 请求地址：https://bird.ioliu.cn/weather
+- 返回值类型：`json/jsonp/xml`
+
+|名称|类型|必须|说明|  
+|----|----|----|----|
+|city|string|是|要查询的城市，如：温州、上海、北京|
+|type|string|否|返回数据的格式,`xml`或`json`，默认`json`|
+|callback|string|否|需要用到`jsonp`时加此参数(**`POST`方式请求时`jsonp`无效**)|
+
+## `mobile`接口
+- 请求方式：`GET/POST`
+- 请求地址：https://bird.ioliu.cn/mobile
+- 返回值类型：`json/jsonp/xml`
+
+|名称|类型|必须|说明|  
+|----|----|----|----|
+|phone|string|是|需要查询的手机号码或手机号码前7位|
+|type|string|否|返回数据的格式,`xml`或`json`，默认`json`|
+|callback|string|否|需要用到`jsonp`时加此参数(**`POST`方式请求时`jsonp`无效**)|
+
+## `netease`接口
+- 请求方式：`GET`
+- 歌曲接口：https://bird.ioliu.cn/netease?id=222222
+- 歌单接口：https://bird.ioliu.cn/netease?playlist_id=222222
+- 返回值类型：`json/jsonp`
+
+|名称|类型|必须|说明|  
+|----|----|----|----|
+|id/playlist_id|string|是|`id/playlist_id`:需要查询的歌曲或者歌单`id`|
