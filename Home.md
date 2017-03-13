@@ -4,7 +4,7 @@
 - [joke](#joke%E7%AC%91%E8%AF%9D%E6%8E%A5%E5%8F%A3)
 - [mobile](#mobile%E6%89%8B%E6%9C%BA%E5%8F%B7%E7%A0%81%E6%8E%A5%E5%8F%A3)
 - [netease](#netease%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90%E6%8E%A5%E5%8F%A3)
-- [weather](#weather%E5%A4%A9%E6%B0%94%E6%9F%A5%E8%AF%A2%E6%8E%A5%E5%8F%A3)
+- <s>[weather](#weather%E5%A4%A9%E6%B0%94%E6%9F%A5%E8%AF%A2%E6%8E%A5%E5%8F%A3)</s> 
 
 
 ## `v1`代理接口：
@@ -70,6 +70,8 @@
 |callback|string|否|需要用到`jsonp`时加此参数|
 
 ## `weather`天气查询接口
+> ⚠️ 由于聚合数据接口不稳定，并于2017-02-27下线了该接口，现估计无法正常使用，请知悉！
+
 - 请求方式：`GET/POST`
 - 请求地址：https://bird.ioliu.cn/weather
 - 返回值类型：`json/jsonp/xml`
