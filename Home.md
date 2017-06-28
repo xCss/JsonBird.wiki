@@ -60,13 +60,13 @@
 
 ## `netease`网易云音乐接口
 - 请求方式：`GET`
-- 歌曲接口：https://bird.ioliu.cn/netease?id=222222
-- 歌单接口：https://bird.ioliu.cn/netease?playlist_id=222222
+- 歌曲接口：https://bird.ioliu.cn/netease/song?id=222222
+- 歌单接口：https://bird.ioliu.cn/netease/playlist?id=222222
 - 返回值类型：`json/jsonp`
 
 |名称|类型|必须|说明|  
 |----|----|----|----|
-|id/playlist_id|string|是|`id/playlist_id`:需要查询的歌曲或者歌单`id`|
+|id|string|是|`id`:需要查询的歌曲或者歌单`id`|
 |callback|string|否|需要用到`jsonp`时加此参数|
 
 ## `weather`天气查询接口
