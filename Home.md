@@ -1,5 +1,6 @@
 # Overview
 - [v1](#v1%E4%BB%A3%E7%90%86%E6%8E%A5%E5%8F%A3)
+- [v2](#v2%E4%BB%A3%E7%90%86%E6%8E%A5%E5%8F%A3)
 - [ip](#ip%E5%9C%B0%E5%9D%80%E6%9F%A5%E8%AF%A2%E6%8E%A5%E5%8F%A3)
 - [joke](#joke%E7%AC%91%E8%AF%9D%E6%8E%A5%E5%8F%A3)
 - [mobile](#mobile%E6%89%8B%E6%9C%BA%E5%8F%B7%E7%A0%81%E6%8E%A5%E5%8F%A3)
@@ -16,6 +17,17 @@
 |----|----|----|----|
 |url|string|是|需要代理的目标接口|
 |callback|string|否|需要用到`jsonp`时加此参数(**`POST`方式请求时`jsonp`无效**)|
+
+## `v2`代理接口：
+- 请求方式：`GET/POST`
+- 请求地址：https://bird.ioliu.cn/v2
+- 返回值类型：`json/jsonp`  
+
+|名称|类型|必须|说明|  
+|----|----|----|----|
+|url|string|是|需要代理的目标接口|
+|callback|string|否|需要用到`jsonp`时加此参数(**`POST`方式请求时`jsonp`无效**)|
+|[custom headers]|string|否|自定义请求头，按需使用|
 
 ## `ip`地址查询接口
 - 请求方式：`GET/POST`
