@@ -6,7 +6,7 @@
 - [joke](#joke%E7%AC%91%E8%AF%9D%E6%8E%A5%E5%8F%A3)
 - [mobile](#mobile%E6%89%8B%E6%9C%BA%E5%8F%B7%E7%A0%81%E6%8E%A5%E5%8F%A3)
 - [netease](#netease%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90%E6%8E%A5%E5%8F%A3)
-- <s>[weather](#weather%E5%A4%A9%E6%B0%94%E6%9F%A5%E8%AF%A2%E6%8E%A5%E5%8F%A3)</s> 
+- [weather](#weather%E5%A4%A9%E6%B0%94%E6%9F%A5%E8%AF%A2%E6%8E%A5%E5%8F%A3)
 
 
 ## `v1`代理接口：
@@ -60,16 +60,15 @@
 > ⚠️若sort存在，则time必须同时存在  
 ⚠️ 随机获取链接不需要参数page、pagesize、sort、time
 
-## `mobile`手机号码接口
-- 请求方式：`GET/POST`
+## `mobile`手机号码接口 `2017/09/03更新`
+- 请求方式：`GET`
 - 请求地址：https://bird.ioliu.cn/mobile
-- 返回值类型：`json/jsonp/xml`
+- 返回值类型：`json/jsonp`
 
 |名称|类型|必须|说明|  
 |----|----|----|----|
-|phone|string|是|需要查询的手机号码或手机号码前7位|
-|type|string|否|返回数据的格式,`xml`或`json`，默认`json`|
-|callback|string|否|需要用到`jsonp`时加此参数(**`POST`方式请求时`jsonp`无效**)|
+|shouji|string|是|需要查询的手机号码或手机号码前7位|
+|callback|string|否|需要用到`jsonp`时加此参数|
 
 ## `netease`网易云音乐接口
 - 请求方式：`GET`
@@ -82,15 +81,13 @@
 |id|string|是|`id`:需要查询的歌曲或者歌单`id`|
 |callback|string|否|需要用到`jsonp`时加此参数|
 
-## `weather`天气查询接口
-> ⚠️ 由于聚合数据接口不稳定，并于2017-02-27下线了该接口，现估计无法正常使用，请知悉！
+## `weather`天气查询接口 `2017/09/03更新`
 
-- 请求方式：`GET/POST`
+- 请求方式：`GET`
 - 请求地址：https://bird.ioliu.cn/weather
-- 返回值类型：`json/jsonp/xml`
+- 返回值类型：`json/jsonp`
 
 |名称|类型|必须|说明|  
 |----|----|----|----|
 |city|string|是|要查询的城市，如：温州、上海、北京|
-|type|string|否|返回数据的格式,`xml`或`json`，默认`json`|
-|callback|string|否|需要用到`jsonp`时加此参数(**`POST`方式请求时`jsonp`无效**)|
+|callback|string|否|需要用到`jsonp`时加此参数|
