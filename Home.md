@@ -60,7 +60,9 @@
 > ⚠️若sort存在，则time必须同时存在  
 ⚠️ 随机获取链接不需要参数page、pagesize、sort、time
 
-## `mobile`手机号码接口 `2017/09/03更新`
+## `mobile`手机号码接口   
+> 2017/09/03更新
+
 - 请求方式：`GET`
 - 请求地址：https://bird.ioliu.cn/mobile
 - 返回值类型：`json/jsonp`
@@ -81,7 +83,8 @@
 |id|string|是|`id`:需要查询的歌曲或者歌单`id`|
 |callback|string|否|需要用到`jsonp`时加此参数|
 
-## `weather`天气查询接口 `2017/09/03更新`
+## `weather`天气查询接口  
+> 2017/09/03更新
 
 - 请求方式：`GET`
 - 请求地址：https://bird.ioliu.cn/weather
