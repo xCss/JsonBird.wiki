@@ -9,18 +9,25 @@ Host: bird.ioliu.cn
 Content-Type: application/x-www-form-urlencoded
 Cache-Control: no-cache
 ...
-somekey: 1
-somekeys: 2 
+customHeaderKey1: customHeaderVal1
+customHeaderKey2: customHeaderVal2
 ```
 
 ### 2. 将`自定义headers`作为参数发送
 ```json
-s:女儿情
-offset:10
-limit:10
-type:1
-headers:{
-    somekey:1,
-    somekeys:2
+POST /v2 HTTP/1.1
+Host: bird.ioliu.cn
+Content-Type: application/x-www-form-urlencoded
+Cache-Control: no-cache
+
+'params':{
+    "s": "女儿情", 
+    "offset": 10, 
+    "limit": 10, 
+    "type": 1,
+    "headers":{
+        "customHeaderKey1": "customHeaderVal1",
+        "customHeaderKey2": "customHeaderVal2" 
+    }
 }
 ```
